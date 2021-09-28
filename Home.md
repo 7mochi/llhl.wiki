@@ -1,3 +1,6 @@
-Welcome to the llhl wiki!
+# LLHL Wiki
 
-Under construction....
+Welcome to the LLHL wiki.
+
+## Frequently Asked Questions
+- Simple Anticheat
